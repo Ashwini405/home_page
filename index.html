@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Grocery Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">🛒 Online Grocery Store</div>
+    <ul class="nav-links">
+        <li>🏠 Home</li>
+        <li>👤 My Profile</li>
+        <li>🛍 Cart (<span id="cart-count">0</span>)</li>
+    </ul>
+</nav>
+
+<div class="products">
+
+  <div class="card">
+    <img src="images/rice.webp" alt="Rice">
+    <h3>Rice</h3>
+    <p>₹60</p>
+    <button onclick="addToCart('Rice', 60)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/milk.webp" alt="Rice">
+    <h3>Milk</h3>
+    <p>₹30</p>
+    <button onclick="addToCart('Milk', 30)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/eggs.webp" alt="Rice">
+    <h3>Eggs</h3>
+    <p>₹90</p>
+    <button onclick="addToCart('Eggs', 90)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/Oil.webp" alt="Rice">
+    <h3>Oil</h3>
+    <p>₹150</p>
+    <button onclick="addToCart('Oil', 150)">Add to Cart</button>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
